@@ -135,6 +135,7 @@ http://{nas ip address}:81
 Should be a login screen
 
 Email : admin@example.com
+
 Password : changeme
 
 It will ask you to change login credentials
@@ -142,7 +143,9 @@ It will ask you to change login credentials
 On your Router (if you need help here just let me know)
 
 Setup port forwarding 
+
 80 -> {nas ip} port 80
+
 443 -> {nas ip} port 443
 
 for domain if you setup with porkbun.com
@@ -157,9 +160,11 @@ under domain name select DNS
 <img width="1348" height="441" alt="image" src="https://github.com/user-attachments/assets/82a7ca12-b125-4e6c-b00d-7f8d8641063e" />
 
 Type : A - Address Record
+
 Host (whatever subdomain name you want - jellyfin is set here)
 
 Answer/Value - your public ip address
+
 can find at https://www.whatismyip.com/
 
 
@@ -182,17 +187,24 @@ Hosts -> Add Proxy Hosts
 domain names -> what you created on porkbun.com (in my case jellyfin.kalvoda.com)
 
 scheme - http
+
 forward hostname/IP - {nas ip address}
+
 Forward Port - 8899 (or from above if different)
 
 <img width="817" height="624" alt="image" src="https://github.com/user-attachments/assets/14ebe8a7-33b7-4219-9dbd-d083c5a13031" />
 
 
 -> SSL Tab
+
 SSL Cert -> Request a new SSL Certificate
+
 Force SSL
+
 HTTP/2 Support
+
 Your email address
+
 and "I agree"
 
 <img width="662" height="655" alt="image" src="https://github.com/user-attachments/assets/883cbb60-b7a5-4d08-a8d9-0ebc1ed69112" />
