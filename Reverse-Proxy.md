@@ -42,9 +42,9 @@ If you need to can find it in Files -> Shared Folder -> right click docker -> pr
 
 Make directories for application
 
-'``
+```
 mkdir apps/nginx-proxy-manager
-'``
+```
 
 cd into that directory
 
